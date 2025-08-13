@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "updated": "2025-08-13",
+  "meta": {
+    "EGFR L858R": {"category": "Sensitizing", "relevance": "First-line EGFR TKI responsive"},
+    "EGFR del19 c.2235_2249del (E746_A750)": {"category": "Sensitizing (Ex19)", "relevance": "Common exon19 deletion"},
+    "EGFR del19 c.2236_2250del (E746_A750)": {"category": "Sensitizing (Ex19)", "relevance": "Common exon19 deletion"},
+    "EGFR del19 c.2240_2257del (L747_P753delinsS)": {"category": "Sensitizing (Ex19)", "relevance": "Less frequent exon19 deletion"},
+    "EGFR del19 c.2240_2254del (L747_T751del)": {"category": "Sensitizing (Ex19)", "relevance": "Exon19 deletion variant"},
+    "EGFR del19 c.2237_2251del (E746_T751delinsA)": {"category": "Sensitizing (Ex19)", "relevance": "Exon19 deletion variant"},
+    "EGFR G719A": {"category": "Uncommon sensitizing", "relevance": "G719X uncommon sensitizing"},
+    "EGFR G719S": {"category": "Uncommon sensitizing", "relevance": "G719X uncommon sensitizing"},
+    "EGFR G719C": {"category": "Uncommon sensitizing", "relevance": "G719X uncommon sensitizing"},
+    "EGFR L861Q": {"category": "Uncommon sensitizing", "relevance": "TKI responsive"},
+    "EGFR S768I": {"category": "Uncommon sensitizing", "relevance": "Often co-occurs; TKI responsive"},
+    "EGFR T790M": {"category": "Resistance (1st/2nd gen)", "relevance": "Gatekeeper; osimertinib target"},
+    "EGFR C797S": {"category": "Resistance (post-osimertinib)", "relevance": "Third-gen TKI resistance"},
+    "EGFR exon20 ins (c.2308_2309insCCAGCGTGG)": {"category": "Exon20 insertion", "relevance": "May require specific inhibitors"},
+    "EGFR A767_V769dup (c.2300_2308dup)": {"category": "Exon20 insertion/dup", "relevance": "Exon20 alteration class"}
+  }
+}

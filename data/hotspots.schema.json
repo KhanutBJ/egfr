@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "updated": "2025-08-13",
+  "reference": "EGFR hotspot weight model (illustrative)",
+  "notes": "Weights applied externally; this file lists locus definitions only.",
+  "hotspots": [
+    {"assay": "EGFR T790M", "kind": "SNV", "pos": 55181378, "group": "T790M"},
+    {"assay": "EGFR C797S", "kind": "SNV", "pos": 55181398, "group": "C797S"},
+    {"assay": "EGFR L858R", "kind": "SNV", "pos": 55191822, "group": "L858R"},
+    {"assay": "EGFR G719A", "kind": "SNV", "pos": 55174015, "group": "G719X"},
+    {"assay": "EGFR G719S", "kind": "SNV", "pos": 55174014, "group": "G719X"},
+    {"assay": "EGFR G719C", "kind": "SNV", "pos": 55174014, "group": "G719X"},
+    {"assay": "EGFR L861Q", "kind": "SNV", "pos": 55191831, "group": "L861Q"},
+    {"assay": "EGFR S768I", "kind": "SNV", "pos": 55181312, "group": "S768I"},
+    {"assay": "EGFR del19 c.2235_2249del (E746_A750)", "kind": "DEL", "start": 55174772, "end": 55174786, "group": "DEL19_COMMON"},
+    {"assay": "EGFR del19 c.2236_2250del (E746_A750)", "kind": "DEL", "start": 55174773, "end": 55174787, "group": "DEL19_COMMON"},
+    {"assay": "EGFR del19 c.2240_2257del (L747_P753delinsS)", "kind": "DEL", "start": 55174777, "end": 55174794, "group": "DEL19_OTHER"},
+    {"assay": "EGFR del19 c.2240_2254del (L747_T751del)", "kind": "DEL", "start": 55174775, "end": 55174789, "group": "DEL19_OTHER"},
+    {"assay": "EGFR del19 c.2237_2251del (E746_T751delinsA)", "kind": "DEL", "start": 55174774, "end": 55174788, "group": "DEL19_OTHER"},
+    {"assay": "EGFR exon20 ins (c.2308_2309insCCAGCGTGG)", "kind": "INS", "start": 55181318, "end": 55181318, "group": "EX20_INS"},
+    {"assay": "EGFR A767_V769dup (c.2300_2308dup)", "kind": "DUP", "start": 55181317, "end": 55181318, "group": "EX20_INS"}
+  ]
+}
